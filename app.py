@@ -71,11 +71,11 @@ with preview:
         enhancer = ImageEnhance.Brightness(image)
         edited_image = enhancer.enhance(brightness / 100)
 
-        # Display the edited image
+        # Display the image with a smaller preview size
         st.image(
             edited_image,
             caption="Your Photo",
-            use_container_width=True
+            width=350
         )
 
         # Prepare the image for downloading
